@@ -1,0 +1,13 @@
+{
+  "Programming": ["Python", "Java", "C++", "C#", "JavaScript", "TypeScript", "Go", "Rust", "Scala", "Kotlin", "PHP", "Swift", "Ruby", "Dart", "Bash", "PowerShell", "MATLAB", "Perl", "Objective-C", "Solidity"],
+  "Frontend": ["React", "Next.js", "Vue.js", "Nuxt.js", "Angular", "Svelte", "Tailwind CSS", "HTML", "CSS", "Sass", "Redux", "jQuery", "Bootstrap", "Vite", "Webpack", "Web accessibility", "Responsive design"],
+  "Backend": ["Flask", "FastAPI", "Django", "Node.js", "Express.js", "NestJS", "Spring Boot", "Spring", ".NET", "ASP.NET", "Laravel", "Ruby on Rails", "GraphQL", "REST API", "gRPC", "Microservices", "WebSockets", "Hibernate", "Kafka", "RabbitMQ"],
+  "Databases": ["SQL", "MySQL", "PostgreSQL", "MongoDB", "SQLite", "Redis", "Elasticsearch", "DynamoDB", "SQL Server", "Oracle Database", "NoSQL", "Snowflake", "BigQuery", "Cassandra", "Neo4j", "MariaDB", "Supabase"],
+  "Cloud": ["AWS", "Azure", "GCP", "EC2", "S3", "AWS Lambda", "CloudFormation", "Firebase", "Heroku", "Vercel", "Cloudflare", "Google Cloud Storage"],
+  "DevOps": ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "CI/CD", "GitLab CI", "Ansible", "Terraform", "Helm", "Linux", "Unix", "Nginx", "Prometheus", "Grafana", "Datadog", "OpenShift", "Argo CD"],
+  "Data & ML": ["Machine learning", "Deep learning", "NLP", "Computer vision", "Generative AI", "LLMs", "TensorFlow", "PyTorch", "scikit-learn", "Pandas", "NumPy", "Keras", "Matplotlib", "Plotly", "Streamlit", "Seaborn", "OpenCV", "Hugging Face", "LangChain", "Apache Spark", "PySpark", "Hadoop", "Airflow", "dbt", "ETL", "Data modeling", "Excel", "Tableau", "Power BI", "Looker", "A/B testing", "Statistics", "Data visualization", "Data analysis"],
+  "Development": ["Git", "GitHub", "GitLab", "Bitbucket", "Agile", "Scrum", "Jira", "Confluence", "Figma", "Postman", "OOP", "Data structures", "Algorithms", "System design", "Design patterns", "Code review", "Technical writing", "UX design", "UI design"],
+  "Testing": ["Unit testing", "Integration testing", "TDD", "Selenium", "Playwright", "Cypress", "Jest", "pytest", "JUnit", "Mocha", "Vitest"],
+  "Mobile": ["Android", "iOS", "Flutter", "React Native", "SwiftUI", "Jetpack Compose"],
+  "Security": ["Cybersecurity", "Network security", "OAuth", "JWT", "IAM", "SIEM", "OWASP", "SOC 2", "Wireshark"]
+}

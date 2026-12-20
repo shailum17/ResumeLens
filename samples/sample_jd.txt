@@ -1,0 +1,8 @@
+We are looking for a software engineer with experience in Python, FastAPI, SQL, Docker, AWS, Git and REST APIs. Knowledge of CI/CD and Kubernetes is preferred.
+
+Responsibilities
+Build and maintain backend services for customer analytics. Design reliable endpoints, improve database performance and collaborate on code reviews.
+
+Qualifications
+2+ years of software development experience or equivalent project work.
+Bachelor's degree in computer science or equivalent practical experience.
